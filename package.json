@@ -1,0 +1,27 @@
+{
+  "name": "unit-converter",
+  "version": "1.0.0",
+  "description": "Unit converter to convert between different units of measurement.\r https://roadmap.sh/projects/unit-converter",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pratyush8385/Unit-Converter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pratyush8385/Unit-Converter/issues"
+  },
+  "homepage": "https://github.com/pratyush8385/Unit-Converter#readme",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1"
+  }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weight Converter</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Weight Converter</h1>
+
+<form method="POST" action="/weight">
+
+  <input type="number" step="any" name="value" placeholder="Enter Value" required>
+
+  <select name="fromUnit">
+    <option value="milligram">Milligram</option>
+    <option value="gram">Gram</option>
+    <option value="kilogram">Kilogram</option>
+    <option value="ounce">Ounce</option>
+    <option value="pound">Pound</option>
+  </select>
+
+  <select name="toUnit">
+    <option value="milligram">Milligram</option>
+    <option value="gram">Gram</option>
+    <option value="kilogram">Kilogram</option>
+    <option value="ounce">Ounce</option>
+    <option value="pound">Pound</option>
+  </select>
+
+  <button type="submit">Convert</button>
+
+</form>
+
+<% if(result !== null){ %>
+<div class="result">
+  Converted Value: <%= result %>
+</div>
+<% } %>
+
+</div>
+
+</body>
+</html>

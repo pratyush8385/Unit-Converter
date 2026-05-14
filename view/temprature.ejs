@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Temperature Converter</h1>
+
+<form method="POST" action="/temperature">
+
+  <input type="number" step="any" name="value" placeholder="Enter Value" required>
+
+  <select name="fromUnit">
+    <option value="Celsius">Celsius</option>
+    <option value="Fahrenheit">Fahrenheit</option>
+    <option value="Kelvin">Kelvin</option>
+  </select>
+
+  <select name="toUnit">
+    <option value="Celsius">Celsius</option>
+    <option value="Fahrenheit">Fahrenheit</option>
+    <option value="Kelvin">Kelvin</option>
+  </select>
+
+  <button type="submit">Convert</button>
+
+</form>
+
+<% if(result !== null){ %>
+<div class="result">
+  Converted Value: <%= result.toFixed(2) %>
+</div>
+<% } %>
+
+</div>
+
+</body>
+</html>

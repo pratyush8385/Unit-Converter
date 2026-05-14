@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Length Converter</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Length Converter</h1>
+
+<form method="POST" action="/length">
+
+  <input type="number" step="any" name="value" placeholder="Enter Value" required>
+
+  <select name="fromUnit">
+    <option value="millimeter">Millimeter</option>
+    <option value="centimeter">Centimeter</option>
+    <option value="meter">Meter</option>
+    <option value="kilometer">Kilometer</option>
+    <option value="inch">Inch</option>
+    <option value="foot">Foot</option>
+    <option value="yard">Yard</option>
+    <option value="mile">Mile</option>
+  </select>
+
+  <select name="toUnit">
+    <option value="millimeter">Millimeter</option>
+    <option value="centimeter">Centimeter</option>
+    <option value="meter">Meter</option>
+    <option value="kilometer">Kilometer</option>
+    <option value="inch">Inch</option>
+    <option value="foot">Foot</option>
+    <option value="yard">Yard</option>
+    <option value="mile">Mile</option>
+  </select>
+
+  <button type="submit">Convert</button>
+
+</form>
+
+<% if(result !== null){ %>
+<div class="result">
+  Converted Value: <%= result %>
+</div>
+<% } %>
+
+</div>
+
+</body>
+</html>
